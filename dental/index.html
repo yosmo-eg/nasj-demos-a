@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مدرسة المنارة الخاصة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0e8f8a;--deep:#0b3d46;--mint:#e4f6f3;--sky:#f4fbfb;--ink:#12303a;--line:#d5ebe8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;color:var(--ink);background:#fff;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--deep)}
+.logo svg{width:34px;height:34px}
+nav a{margin-inline-start:26px;font-size:15px;color:#3b5a63}
+nav a:hover{color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:12px 26px;border-radius:40px;font-weight:600;border:0;cursor:pointer;font-family:inherit;font-size:15px;transition:.25s}
+.btn:hover{background:var(--deep);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--deep);border:1.5px solid var(--deep)}
+.btn.ghost:hover{background:var(--deep);color:#fff}
+.hero{background:linear-gradient(160deg,var(--sky),var(--mint));overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:70px;padding-bottom:70px}
+.tag{display:inline-block;background:#fff;color:var(--teal);padding:4px 16px;border-radius:30px;font-size:13px;font-weight:600;border:1px solid var(--line)}
+h1{font-size:50px;line-height:1.35;color:var(--deep);margin:16px 0;font-weight:700}
+h1 em{font-style:normal;color:var(--teal)}
+.hero p{color:#476770;max-width:480px;margin-bottom:28px;font-size:17px}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:36px;margin-top:42px}
+.stats b{display:block;font-size:30px;color:var(--deep)}
+.stats span{font-size:13px;color:#5d7f87}
+.tooth{width:100%;max-width:420px;margin:auto;display:block;filter:drop-shadow(0 30px 40px rgba(14,143,138,.25));animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+section{padding:80px 0}
+.sec-h{text-align:center;margin-bottom:46px}
+.sec-h h2{font-size:34px;color:var(--deep)}
+.sec-h p{color:#5d7f87}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;transition:.3s}
+.card:hover{box-shadow:0 18px 40px rgba(11,61,70,.1);transform:translateY(-6px);border-color:var(--teal)}
+.card .ic{width:54px;height:54px;border-radius:16px;background:var(--mint);display:grid;place-items:center;margin-bottom:16px}
+.card .ic svg{width:28px;height:28px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;margin-bottom:6px;color:var(--deep)}
+.card p{font-size:14.5px;color:#58757d}
+.card .pr{margin-top:14px;font-weight:600;color:var(--teal);font-size:14px}
+.ba{background:var(--sky)}
+.ba .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.cmp{position:relative;aspect-ratio:4/3;border-radius:26px;overflow:hidden;user-select:none;box-shadow:0 20px 50px rgba(11,61,70,.15);direction:ltr}
+.cmp .l{position:absolute;inset:0;display:grid;place-items:center}
+.cmp .after{background:linear-gradient(135deg,#fff,#dff5f1)}
+.cmp .before{background:linear-gradient(135deg,#d9c9a0,#a98f56);clip-path:inset(0 50% 0 0)}
+.cmp svg{width:60%}
+.cmp .lab{position:absolute;top:14px;padding:3px 14px;border-radius:20px;background:rgba(0,0,0,.45);color:#fff;font-size:12px}
+.cmp .before .lab{left:14px}.cmp .after .lab{right:14px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3}
+.cmp .bar{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;z-index:2}
+.cmp .bar::after{content:"";position:absolute;top:50%;left:50%;width:42px;height:42px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.ba h2{font-size:32px;color:var(--deep);margin-bottom:12px}
+.ba ul{list-style:none;margin-top:18px}
+.ba li{padding:8px 0;border-bottom:1px dashed var(--line);display:flex;gap:10px}
+.ba li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);margin-top:12px;flex:none}
+.book{background:var(--deep);color:#fff}
+.book .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
+.book h2{font-size:34px;margin-bottom:12px}
+.book p{color:#a9cdd0}
+form{background:#fff;color:var(--ink);border-radius:26px;padding:32px}
+label{font-size:13px;font-weight:600;color:var(--deep);display:block;margin:12px 0 6px}
+input.f,select{width:100%;padding:12px 16px;border:1.5px solid var(--line);border-radius:14px;font-family:inherit;font-size:15px;background:var(--sky)}
+input.f:focus,select:focus{outline:0;border-color:var(--teal)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{padding:9px 0;border:1.5px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;font-family:inherit;font-size:14px;transition:.2s}
+.slot:hover{border-color:var(--teal)}
+.slot.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.slot.off{opacity:.35;text-decoration:line-through;pointer-events:none}
+form .btn{width:100%;margin-top:20px;padding:14px}
+.ok{display:none;text-align:center;padding:30px 10px}
+.ok.show{display:block}
+.ok svg{width:64px;height:64px;stroke:var(--teal);fill:none;stroke-width:2}
+.ok h3{color:var(--deep);margin:10px 0 4px;font-size:22px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 22px;margin-bottom:12px;max-width:760px;margin-inline:auto}
+.faq summary{cursor:pointer;font-weight:600;color:var(--deep);list-style:none;display:flex;justify-content:space-between}
+.faq summary::after{content:"+";color:var(--teal);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{margin-top:8px;color:#58757d;font-size:15px}
+footer{background:#082a31;color:#8fb5b8;padding:30px 0;text-align:center;font-size:14px}
+footer small{display:block;margin-top:8px;opacity:.55;font-size:12px}
+@media(max-width:860px){.hero .wrap,.ba .wrap,.book .wrap{grid-template-columns:1fr}.grid{grid-template-columns:1fr}h1{font-size:36px}nav{display:none}.stats{gap:20px}section{padding:56px 0}}
+.xs{padding:72px 5vw;max-width:none;margin:0;background:#fff;color:#12303a;font-family:'IBM Plex Sans Arabic',sans-serif;line-height:1.9;font-size:16px;text-align:right;direction:rtl;position:relative}
+.xs.alt{background:#f4fbfb}
+.xw{max-width:1100px;margin:auto}
+.xh{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:clamp(28px,4vw,40px);line-height:1.35;margin:0 0 10px;color:#0b3d46;font-weight:700}
+.xk{font-size:13px;letter-spacing:1px;color:#0e8f8a;margin:0 0 6px;font-weight:700}
+.xp{color:#58757d;max-width:720px;margin:0 0 26px}
+.xg2{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.xg3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.xc{background:#fff;border:1px solid #d5ebe8;border-radius:22px;padding:24px;color:#12303a}
+.xc h3{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:21px;margin:8px 0 4px;color:#0b3d46;line-height:1.5}
+.xc p{color:#58757d;font-size:15px;margin:0}
+.xc small{color:#0e8f8a;font-weight:700;font-size:13px}
+.xav{width:60px;height:60px;border-radius:50%;background:#0e8f8a;color:#fff;display:grid;place-items:center;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:26px;font-weight:700}
+.xst{display:grid;gap:14px}
+.xst div{background:#fff;border:1px solid #d5ebe8;border-radius:22px;padding:18px 22px}
+.xst b{display:block;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:34px;color:#0e8f8a;line-height:1.2}
+.xst span{color:#58757d;font-size:14px}
+.xt{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5ebe8;border-radius:22px;overflow:hidden}
+.xt th,.xt td{padding:14px 18px;text-align:right;border-bottom:1px solid #d5ebe8;font-size:15px}
+.xt th{background:#0e8f8a;color:#fff;font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700}
+.xt tr:last-child td{border-bottom:0}
+.xt td:last-child{font-weight:700;color:#0e8f8a;white-space:nowrap}
+.xn{font-size:13px;color:#58757d;margin-top:12px}
+.xf details{background:#fff;border:1px solid #d5ebe8;border-radius:22px;padding:14px 22px;margin-bottom:12px}
+.xf summary{cursor:pointer;font-weight:700;color:#0b3d46;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.xf summary::-webkit-details-marker{display:none}
+.xf summary::after{content:"+";color:#0e8f8a;font-size:22px;line-height:1}
+.xf details[open] summary::after{content:"\2212"}
+.xf details p{margin:8px 0 0;color:#58757d;font-size:15px}
+.xform{background:#fff;border:1px solid #d5ebe8;border-radius:22px;padding:26px}
+.xform label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#0b3d46}
+.xform input,.xform select,.xform textarea{width:100%;padding:11px 14px;border:1.5px solid #d5ebe8;border-radius:14px;font-family:inherit;font-size:15px;background:#f4fbfb;color:#12303a}
+.xform textarea{height:96px;resize:vertical}
+.xform input:focus,.xform select:focus,.xform textarea:focus{outline:0;border-color:#0e8f8a}
+.xform button{margin-top:18px;width:100%;padding:13px;border:0;cursor:pointer;font-family:inherit;font-size:16px;font-weight:700;background:#0e8f8a;color:#fff;border-radius:14px;}
+.xform button:hover{filter:brightness(1.1)}
+.xok{margin-top:14px;color:#0e8f8a;font-weight:700;min-height:26px}
+.xinfo p{margin:0 0 10px;color:#58757d}
+.xinfo b{color:#0b3d46}
+.xph{display:inline-block;background:#f4fbfb;color:#12303a;border:1px dashed #0e8f8a;padding:0 10px;border-radius:6px;font-size:14px}
+@media(max-width:860px){.xg2,.xg3{grid-template-columns:1fr}.xs{padding:52px 6vw}.xt{font-size:14px;display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#0e8f8a"/><path d="M8 17l12-7 12 7-12 7z" fill="#fff"/><path d="M13 21v6c0 2 3.500 4 7 4s7-2 7-4v-6l-7 4z" fill="#fff" opacity=".8"/></svg>مدرسة المنارة</a>
+<nav><a href="#services">المراحل</a><a href="#results">النتائج</a><a href="#fees">المصروفات</a><a href="#book">زيارة المدرسة</a><a href="#faq">أسئلة شائعة</a><a href="#contact">تواصل معنا</a></nav>
+<a class="btn" href="#book">احجز زيارة</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="tag">مدرسة خاصة من رياض الأطفال حتى الإعدادية</span>
+<h1>تعليم <em>هادئ</em> يبني الفهم قبل الحفظ</h1>
+<p>فصول صغيرة، معلمون متابعون، ومناهج تجمع بين المقرر الرسمي والأنشطة والمهارات. نبني عادة المذاكرة مع الطفل لا بدلًا عنه.</p>
+<div class="btns"><a class="btn" href="#book">احجز زيارة للمدرسة</a><a class="btn ghost" href="#services">تعرف على المراحل</a></div>
+<div class="stats"><div><b data-n="14">0</b><span>سنة في التعليم</span></div><div><b data-n="1200">0</b><span>طالب وطالبة</span></div><div><b data-n="85">0</b><span>معلم ومعلمة</span></div></div>
+</div>
+<svg class="tooth" viewBox="0 0 300 320"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c9ece8"/></linearGradient></defs><path d="M40 150L150 60l110 90v140H40z" fill="url(#g)" stroke="#0e8f8a" stroke-width="4" stroke-linejoin="round"/><path d="M20 152L150 40l130 112" fill="none" stroke="#0e8f8a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="128" y="206" width="44" height="84" rx="8" fill="#0e8f8a" opacity=".85"/><g fill="#fff" stroke="#0e8f8a" stroke-width="3"><rect x="62" y="176" width="40" height="40" rx="6"/><rect x="198" y="176" width="40" height="40" rx="6"/></g><path d="M150 40V10l30 10-30 10" fill="#0e8f8a"/><circle cx="250" cy="48" r="10" fill="#0e8f8a" opacity=".25"/><circle cx="46" cy="60" r="14" fill="#0e8f8a" opacity=".15"/></svg>
+</div></div>
+
+<section id="services"><div class="wrap">
+<div class="sec-h"><h2>المراحل الدراسية</h2><p>من أول يوم في الروضة حتى شهادة الإعدادية</p></div>
+<div class="grid">
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M6 20c0-4 3-6 6-6s6 2 6 6"/></svg></div><h3>رياض الأطفال</h3><p>تعلم باللعب، وحروف وأرقام وسلوكيات، مع مشرفة لكل عشرة أطفال.</p><div class="pr">المصروفات من 18,000 ج.م سنويًا</div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h7a2 2 0 012 2v12a2 2 0 00-2-2H4zM20 5h-7a2 2 0 00-2 2v12a2 2 0 012-2h7z"/></svg></div><h3>المرحلة الابتدائية</h3><p>أساس قوي في القراءة والحساب والعلوم بمتابعة يومية من المعلم.</p><div class="pr">المصروفات من 24,000 ج.م سنويًا</div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12l9-8 9 8M5 10v10h14V10"/></svg></div><h3>المرحلة الإعدادية</h3><p>مناهج مدعومة بمشروعات بحثية وحصص مراجعة قبل كل امتحان.</p><div class="pr">المصروفات من 28,000 ج.م سنويًا</div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3>برنامج اللغات</h3><p>رفع مستوى الإنجليزية والفرنسية بمجموعات صغيرة وقراءات خارجية.</p><div class="pr">إضافة 4,500 ج.م سنويًا</div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.500 5 5.500.8-4 3.900.9 5.500L12 15.600 7.100 18.200 8 12.700 4 8.800 9.500 8z"/></svg></div><h3>الأنشطة والمواهب</h3><p>رسم ومسرح ورياضة وبرمجة مبسطة بعد اليوم الدراسي.</p><div class="pr">من 300 ج.م شهريًا للنشاط</div></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="3"/><path d="M4 10h16M9 15h6"/></svg></div><h3>الدعم التعليمي</h3><p>حصص تقوية للطلاب المتعثرين وحصص إثراء للمتفوقين.</p><div class="pr">مشمول في المصروفات</div></div>
+</div></div></section>
+
+<section class="ba" id="results"><div class="wrap">
+<div class="cmp" id="cmp">
+<div class="l after"><span class="lab">نهاية العام</span><svg viewBox="0 0 240 110"><g fill="#0e8f8a" stroke="#0b6f6b" stroke-width="2"><rect x="12" y="60" width="26" height="40" rx="8"/><rect x="50" y="48" width="26" height="52" rx="8"/><rect x="88" y="36" width="26" height="64" rx="8"/><rect x="126" y="24" width="26" height="76" rx="8"/><rect x="164" y="12" width="26" height="88" rx="8"/><rect x="202" y="4" width="26" height="96" rx="8"/></g></svg></div>
+<div class="l before" id="bef"><span class="lab">بداية العام</span><svg viewBox="0 0 240 110"><g fill="#e7d79a" stroke="#b49a4c" stroke-width="2"><rect x="12" y="80" width="26" height="20" rx="8"/><rect x="50" y="76" width="26" height="24" rx="8"/><rect x="88" y="70" width="26" height="30" rx="8"/><rect x="126" y="72" width="26" height="28" rx="8"/><rect x="164" y="64" width="26" height="36" rx="8"/><rect x="202" y="68" width="26" height="32" rx="8"/></g></svg></div>
+<div class="bar" id="bar"></div><input type="range" min="0" max="100" value="50" id="rng" aria-label="مقارنة بداية العام ونهايته">
+</div>
+<div><h2>نمو يمكن قياسه</h2><p style="color:#58757d">حرّك المؤشر لترى متوسط مهارات الطالب في القراءة والكتابة والحساب بين بداية العام ونهايته. نقيس كل شهر ونشارك النتيجة مع ولي الأمر.</p>
+<ul><li>اختبار تحديد مستوى في أول أسبوعين</li><li>تقرير شهري لكل طالب</li><li>اجتماع أولياء أمور كل فصل دراسي</li><li>خطة علاجية فورية عند أي تراجع</li></ul></div>
+</div></section>
+<section class="xs alt" id="about"><div class="xw"><div class="xg2"><div><div class="xk">عن المدرسة</div><h2 class="xh">مدرسة تضع الطفل في المنتصف</h2><p class="xp" style="max-width:none">بدأت مدرسة المنارة من فكرة بسيطة: أن يذهب الطفل إلى المدرسة وهو مطمئن، ويعود إلى البيت وهو يحكي ما تعلمه. نحافظ على كثافة فصول منخفضة حتى يعرف المعلم كل طالب باسمه ومستواه.</p><p class="xp" style="max-width:none">نجمع بين المنهج الرسمي وبين الأنشطة والمهارات الحياتية، ونعمل مع الأسرة كشريك في كل خطوة.</p></div><div class="xst"><div><b>٢٥</b><span>طالبًا كحد أقصى في الفصل</span></div><div><b>٤:١</b><span>نسبة الطلاب لكل مشرف في الروضة</span></div><div><b>٩٢٪</b><span>حضور أولياء الأمور في الاجتماعات</span></div></div></div></div></section>
+<section class="xs" id="fees"><div class="xw"><div class="xk">المصروفات</div><h2 class="xh">مصروفات واضحة بلا مفاجآت</h2><p class="xp">المصروفات السنوية تشمل الكتب والأنشطة الأساسية. يمكن سدادها على أقساط.</p><table class="xt"><tr><th>المرحلة</th><th>ما تشمله</th><th>المصروفات السنوية</th></tr><tr><td>رياض الأطفال</td><td>يوم دراسي كامل ووجبة خفيفة وأنشطة</td><td>18,000 ج.م</td></tr><tr><td>الابتدائية</td><td>المنهج والأنشطة والكتب</td><td>24,000 ج.م</td></tr><tr><td>الإعدادية</td><td>المنهج والمعامل والمشروعات</td><td>28,000 ج.م</td></tr><tr><td>برنامج اللغات</td><td>إضافة اختيارية لأي مرحلة</td><td>4,500 ج.م</td></tr><tr><td>الحافلة المدرسية</td><td>حسب المنطقة</td><td>تحدد عند التسجيل</td></tr></table><div class="xn">المبالغ للعرض ويحددها مكتب القبول عند التقديم. خصم للأخوة عند التحاق طفلين أو أكثر.</div></div></section>
+<section class="xs alt" id="teachers"><div class="xw"><div class="xk">الهيئة التعليمية</div><h2 class="xh">من سيتعلم معهم ابنك</h2><p class="xp">معلمون ومعلمات متخصصون بالمرحلة، ومتابعون لحالة كل طالب.</p><div class="xg3"><div class="xc"><div class="xav">ه</div><h3>أ. هالة المنشاوي</h3><small>مديرة المدرسة</small><p>تربوية بخبرة طويلة في الإدارة المدرسية وتطوير المناهج.</p></div><div class="xc"><div class="xav">س</div><h3>أ. سامح الجندي</h3><small>منسق المرحلة الابتدائية</small><p>معلم رياضيات يركز على الفهم والتدريب بدل الحفظ.</p></div><div class="xc"><div class="xav">م</div><h3>أ. مريم الدسوقي</h3><small>معلمة اللغة الإنجليزية</small><p>تدرّس بأسلوب المحادثة وتشرف على نادي القراءة.</p></div></div></div></section>
+<section class="xs" id="news"><div class="xw"><div class="xk">أخبار المدرسة</div><h2 class="xh">ما يحدث هذا الشهر</h2><div class="xg3" style="margin-top:20px"><div class="xc"><small>نوفمبر ٢٠٢٦</small><h3>فتح باب التقديم للعام القادم</h3><p>يبدأ التقديم لجميع المراحل، مع أولوية للأخوة وأبناء العاملين.</p></div><div class="xc"><small>نوفمبر ٢٠٢٦</small><h3>يوم الأسرة المفتوح</h3><p>فعاليات وورش للأطفال وجولة في الفصول للتعرف على المدرسة.</p></div><div class="xc"><small>أكتوبر ٢٠٢٦</small><h3>معرض العلوم الأول</h3><p>عرض الطلاب مشروعاتهم أمام الأهالي وتم اختيار أفضل ثلاثة مشروعات.</p></div></div></div></section>
+
+<section class="book" id="book"><div class="wrap">
+<div><h2>احجز زيارة للمدرسة</h2><p>اختر المرحلة والوقت المناسب وسيتواصل معك مكتب القبول لتأكيد الموعد. الزيارة تشمل جولة في الفصول ولقاء مع المسؤولة عن المرحلة.</p></div>
+<form id="bf">
+<div id="fields">
+<label>اسم ولي الأمر</label><input class="f" required placeholder="اسمك الكريم" id="nm">
+<label>المرحلة المطلوبة</label><select id="sv"><option>رياض الأطفال</option><option>الابتدائية</option><option>الإعدادية</option><option>برنامج اللغات</option></select>
+<label>اليوم</label><input class="f" type="date" id="dt" required>
+<label>الساعة</label>
+<div class="slots" id="sl"></div>
+<button class="btn" type="submit">تأكيد طلب الزيارة</button>
+</div>
+<div class="ok" id="ok"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>تم استلام طلبك</h3><p id="okt" style="color:#58757d"></p><button type="button" class="btn ghost" style="margin-top:14px;width:auto" onclick="resetF()">طلب زيارة آخر</button></div>
+</form>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+<div class="sec-h"><h2>أسئلة شائعة</h2></div>
+<details><summary>ما شروط القبول؟</summary><p>التقديم بالأوراق الرسمية وجلسة تعارف مع الطفل واختبار تحديد مستوى بسيط لا يستبعد أحدًا، الهدف منه معرفة نقطة البداية.</p></details>
+<details><summary>هل يمكن سداد المصروفات على أقساط؟</summary><p>نعم، يمكن تقسيم المصروفات على ثلاث دفعات خلال العام الدراسي، ويوضح مكتب القبول مواعيدها.</p></details>
+<details><summary>كم عدد الطلاب في الفصل؟</summary><p>لا يتجاوز عدد الفصل خمسة وعشرين طالبًا، وفي رياض الأطفال لا يزيد عن عشرين.</p></details>
+<details><summary>كيف أتابع مستوى ابني؟</summary><p>نرسل تقريرًا شهريًا، ونعقد اجتماعًا لأولياء الأمور كل فصل دراسي، ويمكنك طلب لقاء مع المعلم في أي وقت.</p></details>
+</div></section>
+<section class="xs alt" id="contact"><div class="xw"><div class="xg2"><div class="xinfo"><div class="xk">تواصل معنا</div><h2 class="xh">اسألنا عن أي شيء</h2><p class="xp">اكتب سؤالك وسيرد عليك مكتب القبول في أقرب وقت. البيانات التالية أماكن مؤقتة يستبدلها صاحب المدرسة ببياناته.</p><p><b>الهاتف:</b> <span class="xph">[رقم هاتف المدرسة]</span></p><p><b>العنوان:</b> <span class="xph">[عنوان المدرسة]</span></p><p><b>البريد:</b> <span class="xph">[البريد الإلكتروني]</span></p><p><b>مواعيد المكتب:</b> <span class="xph">[الأيام والساعات]</span></p></div><form class="xform" id="cf"><label>الاسم</label><input required name="n" autocomplete="name"><label>رقم الهاتف</label><input required name="p" inputmode="tel" placeholder="رقمك للتواصل"><label>موضوع الرسالة</label><select name="s"><option>استفسار عن القبول</option><option>المصروفات</option><option>زيارة المدرسة</option><option>أخرى</option></select><label>رسالتك</label><textarea name="m" required></textarea><button type="submit">إرسال الرسالة</button><div class="xok" role="status"></div></form></div></div></section>
+<footer><div class="wrap">مدرسة المنارة الخاصة<small>جميع الحقوق محفوظة. بيانات التواصل في هذا الموقع أماكن مؤقتة.</small></div></footer>
+<script>
+const $=s=>document.querySelector(s);
+document.querySelectorAll('[data-n]').forEach(e=>{const t=+e.dataset.n;let c=0;const st=Math.ceil(t/60);const i=setInterval(()=>{c=Math.min(t,c+st);e.textContent=c.toLocaleString('ar-EG');if(c>=t)clearInterval(i)},25)});
+$('#rng').addEventListener('input',e=>{const v=e.target.value;$('#bef').style.clipPath='inset(0 '+(100-v)+'% 0 0)';$('#bar').style.left=v+'%'});
+const times=['9:00','10:00','11:00','12:00','1:00','2:00','3:00','4:00'];let sel='';
+const sl=$('#sl');
+function mk(){sl.innerHTML='';times.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.className='slot'+((i*7+new Date($('#dt').value||Date.now()).getDate())%5==0?' off':'');b.textContent=t;b.onclick=()=>{sel=t;sl.style.outline='';sl.querySelectorAll('.slot').forEach(x=>x.classList.remove('on'));b.classList.add('on')};sl.appendChild(b)});sel=''}
+const d=new Date();d.setDate(d.getDate()+1);$('#dt').value=d.toISOString().slice(0,10);$('#dt').min=d.toISOString().slice(0,10);mk();$('#dt').addEventListener('change',mk);
+$('#bf').addEventListener('submit',e=>{e.preventDefault();if(!sel){sl.style.outline='2px solid #e35';return}
+$('#fields').style.display='none';$('#ok').classList.add('show');$('#okt').textContent=$('#nm').value+'، طلب زيارتك لمرحلة "'+$('#sv').value+'" يوم '+$('#dt').value+' الساعة '+sel+'. سيتواصل معك مكتب القبول للتأكيد.'});
+function resetF(){$('#fields').style.display='';$('#ok').classList.remove('show');$('#bf').reset();sl.style.outline='';mk()}
+
+document.querySelectorAll('.xform').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const n=f.elements.n.value.trim();f.querySelector('.xok').textContent='شكرًا '+n+'، تم استلام رسالتك وسنرد عليك على الرقم الذي كتبته.';f.reset()}));
+</script>
+</body>
+</html>

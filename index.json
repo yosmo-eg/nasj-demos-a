@@ -1,0 +1,72 @@
+[
+  {
+    "folder": "dental",
+    "title": "مدرسة المنارة الخاصة",
+    "field": "مدرسة",
+    "description": "مدرسة خاصة من الروضة إلى الإعدادية بمقارنة نمو الطلاب وحجز زيارة.",
+    "screenshot": "shots/dental.png"
+  },
+  {
+    "folder": "restaurant",
+    "title": "معهد السراج الأزهري",
+    "field": "معهد أزهري",
+    "description": "معهد أزهري داكن بتبويب للمراحل والبرامج وطلب التحاق.",
+    "screenshot": "shots/restaurant.png"
+  },
+  {
+    "folder": "gym",
+    "title": "أكاديمية رمز للروبوتات والبرمجة",
+    "field": "أكاديمية روبوتات",
+    "description": "أكاديمية بتصميم جريء وجدول حصص وحاسبات للدورة وباقات.",
+    "screenshot": "shots/gym.png"
+  },
+  {
+    "folder": "tutoring",
+    "title": "مستر مالك سعد للرياضيات",
+    "field": "مدرس بعلامة شخصية",
+    "description": "موقع مدرس رياضيات بألوان مرحة وتحدي سرعة وتسجيل.",
+    "screenshot": "shots/tutoring.png"
+  },
+  {
+    "folder": "law",
+    "title": "مكتبة ونادي الوراق",
+    "field": "مكتبة ونادي قراءة",
+    "description": "مكتبة ونادي قراءة بطابع تحريري هادئ وأقسام منسدلة واشتراك.",
+    "screenshot": "shots/law.png"
+  },
+  {
+    "folder": "barber",
+    "title": "كُتّاب الأصالة للخط العربي",
+    "field": "مدرسة خط",
+    "description": "مدرسة خط عربي بطابع كلاسيكي ودورات برسوم وحجز مقعد.",
+    "screenshot": "shots/barber.png"
+  },
+  {
+    "folder": "cafe",
+    "title": "حضانة سنابل",
+    "field": "حضانة أطفال",
+    "description": "حضانة دافئة ببرامج وأنشطة وطلب تسجيل بالسلة.",
+    "screenshot": "shots/cafe.png"
+  },
+  {
+    "folder": "language",
+    "title": "معهد بيان للغات",
+    "field": "معهد لغات",
+    "description": "معهد لغات بتصميم متوهج واختبار مستوى وباقات.",
+    "screenshot": "shots/language.png"
+  },
+  {
+    "folder": "pharmacy",
+    "title": "منصة دروب للدورات",
+    "field": "منصة دورات",
+    "description": "منصة دورات بتصنيفات وبحث وسلة تسجيل وخصم.",
+    "screenshot": "shots/pharmacy.png"
+  },
+  {
+    "folder": "engineering",
+    "title": "أكاديمية إتقان للتدريب التقني",
+    "field": "أكاديمية تدريب مهني",
+    "description": "أكاديمية تدريب فني بتصميم مخططات وحاسبة رسوم دورة.",
+    "screenshot": "shots/engineering.png"
+  }
+]

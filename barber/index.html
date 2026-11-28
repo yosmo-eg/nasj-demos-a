@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كُتّاب الأصالة لتعليم الخط العربي</title>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f1e6cf;--red:#b3261e;--navy:#14284b;--ink:#1c1a17;--tan:#d9c7a1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Cairo',sans-serif;line-height:1.75}
+a{text-decoration:none;color:inherit}
+.stripe{height:14px;background:repeating-linear-gradient(135deg,var(--red) 0 20px,var(--cream) 20px 40px,var(--navy) 40px 60px,var(--cream) 60px 80px)}
+.hd{background:var(--navy);color:var(--cream);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw}
+.hd nav a{margin-inline-start:24px;font-weight:600;font-size:15px;opacity:.85}
+.hd nav a:hover{color:#ffd37a;opacity:1}
+.lg{font-family:'Lalezar';font-size:32px;color:#fff;display:flex;align-items:center;gap:12px}
+.pole{width:18px;height:40px;border-radius:9px;border:2px solid #fff;background:repeating-linear-gradient(160deg,var(--red) 0 8px,#fff 8px 16px,var(--navy) 16px 24px,#fff 24px 32px);background-size:100% 64px;animation:spin 1.6s linear infinite}
+@keyframes spin{to{background-position:0 64px}}
+.bt{display:inline-block;background:var(--red);color:#fff;font-family:'Lalezar';font-size:20px;padding:6px 30px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;transition:.1s;border-radius:4px}
+.bt:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.bt.n{background:var(--navy)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;padding:60px 5vw;align-items:center;background:radial-gradient(circle at 20% 30%,#f8efdb,var(--cream))}
+.hero h1{font-family:'Lalezar';font-size:clamp(54px,9vw,128px);line-height:1;color:var(--navy)}
+.hero h1 span{color:var(--red);display:block}
+.hero p{max-width:460px;font-size:18px;margin:16px 0 26px}
+.badge{width:min(340px,100%);aspect-ratio:1;border-radius:50%;margin:auto;background:var(--navy);border:10px double var(--cream);outline:6px solid var(--navy);color:var(--cream);display:grid;place-items:center;text-align:center;font-family:'Lalezar';animation:wob 6s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(4deg)}}
+.badge div{font-size:26px;line-height:1.3}
+.badge b{display:block;font-size:76px;color:#ffd37a;line-height:1.1}
+.badge hr{width:70%;border:0;border-top:2px dashed #ffffff60;margin:8px auto}
+section{padding:70px 5vw}
+.t{text-align:center;margin-bottom:34px}
+.t h2{font-family:'Lalezar';font-size:54px;color:var(--navy);line-height:1.2}
+.t h2::after{content:"";display:block;width:140px;height:8px;margin:6px auto 0;background:repeating-linear-gradient(135deg,var(--red) 0 8px,var(--navy) 8px 16px)}
+.menu{max-width:760px;margin:auto;background:#fff9ea;border:4px solid var(--navy);padding:34px 40px;box-shadow:8px 8px 0 var(--tan)}
+.sv{display:flex;align-items:baseline;gap:10px;padding:12px 0;cursor:pointer;user-select:none}
+.sv input{accent-color:var(--red);width:20px;height:20px;align-self:center}
+.sv h3{font-family:'Lalezar';font-size:26px;font-weight:400;color:var(--navy)}
+.sv .d{flex:1;border-bottom:2px dotted #b7a77f}
+.sv .p{font-family:'Lalezar';font-size:24px;color:var(--red)}
+.sv small{display:block;font-size:13px;color:#7a6e55;font-family:'Cairo'}
+.tot{margin-top:18px;padding-top:16px;border-top:4px double var(--navy);display:flex;justify-content:space-between;font-family:'Lalezar';font-size:30px}
+.tot b{color:var(--red);font-weight:400}
+.bk{background:var(--navy);color:var(--cream)}
+.bk .t h2{color:#fff}.bk .t h2::after{background:repeating-linear-gradient(135deg,var(--red) 0 8px,var(--cream) 8px 16px)}
+.bw{max-width:820px;margin:auto}
+.step{font-family:'Lalezar';font-size:24px;color:#ffd37a;margin:24px 0 10px}
+.bar{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.br{background:var(--cream);color:var(--ink);border:3px solid transparent;padding:16px;text-align:center;cursor:pointer;font-family:inherit;transition:.15s}
+.br:hover{transform:translateY(-3px)}
+.br.on{border-color:#ffd37a;background:#fff}
+.br b{font-family:'Lalezar';font-size:24px;font-weight:400;display:block;color:var(--navy)}
+.br small{color:#6a5f49}
+.tm{display:flex;flex-wrap:wrap;gap:8px}
+.tm button{background:transparent;border:2px solid var(--cream);color:var(--cream);padding:6px 20px;font-family:'Lalezar';font-size:20px;cursor:pointer}
+.tm button.on{background:#ffd37a;color:var(--navy);border-color:#ffd37a}
+.tm button:disabled{opacity:.3;text-decoration:line-through;cursor:default}
+.nm{width:100%;padding:12px;font-family:inherit;font-size:17px;border:3px solid var(--cream);background:#fff9ea}
+.sum{margin-top:28px;padding:18px;border:3px dashed #ffd37a;text-align:center;font-size:18px;min-height:64px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1000px;margin:auto}
+.gal div{aspect-ratio:1;border:4px solid var(--navy);display:grid;place-items:center;font-family:'Lalezar';font-size:30px;color:#fff;box-shadow:5px 5px 0 var(--ink)}
+footer{background:var(--ink);color:#bfb49b;text-align:center;padding:26px;font-size:14px}
+footer small{display:block;font-size:12px;opacity:.6}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.bar{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr)}.hd nav{display:none}.menu{padding:20px}.badge{max-width:260px}}
+.xs{padding:72px 5vw;max-width:none;margin:0;background:#f1e6cf;color:#1c1a17;font-family:'Cairo',sans-serif;line-height:1.9;font-size:16px;text-align:right;direction:rtl;position:relative}
+.xs.alt{background:#fff9ea}
+.xw{max-width:1100px;margin:auto}
+.xh{font-family:'Lalezar',sans-serif;font-size:clamp(28px,4vw,40px);line-height:1.35;margin:0 0 10px;color:#14284b;font-weight:400}
+.xk{font-size:13px;letter-spacing:1px;color:#b3261e;margin:0 0 6px;font-weight:700}
+.xp{color:#6a5f49;max-width:720px;margin:0 0 26px}
+.xg2{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.xg3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.xc{background:#fff9ea;border:3px solid #14284b;border-radius:4px;box-shadow:6px 6px 0 #d9c7a1;padding:24px;color:#1c1a17}
+.xc h3{font-family:'Lalezar',sans-serif;font-size:21px;margin:8px 0 4px;color:#14284b;line-height:1.5}
+.xc p{color:#6a5f49;font-size:15px;margin:0}
+.xc small{color:#b3261e;font-weight:700;font-size:13px}
+.xav{width:60px;height:60px;border-radius:50%;background:#b3261e;color:#fff;display:grid;place-items:center;font-family:'Lalezar',sans-serif;font-size:26px;font-weight:700}
+.xst{display:grid;gap:14px}
+.xst div{background:#fff9ea;border:3px solid #14284b;border-radius:4px;box-shadow:6px 6px 0 #d9c7a1;padding:18px 22px}
+.xst b{display:block;font-family:'Lalezar',sans-serif;font-size:34px;color:#b3261e;line-height:1.2}
+.xst span{color:#6a5f49;font-size:14px}
+.xt{width:100%;border-collapse:collapse;background:#fff9ea;border:3px solid #14284b;border-radius:4px;box-shadow:6px 6px 0 #d9c7a1;overflow:hidden}
+.xt th,.xt td{padding:14px 18px;text-align:right;border-bottom:1px solid #1c1a17;font-size:15px}
+.xt th{background:#b3261e;color:#fff;font-family:'Lalezar',sans-serif;font-weight:700}
+.xt tr:last-child td{border-bottom:0}
+.xt td:last-child{font-weight:700;color:#b3261e;white-space:nowrap}
+.xn{font-size:13px;color:#6a5f49;margin-top:12px}
+.xf details{background:#fff9ea;border:3px solid #14284b;border-radius:4px;box-shadow:6px 6px 0 #d9c7a1;padding:14px 22px;margin-bottom:12px}
+.xf summary{cursor:pointer;font-weight:700;color:#14284b;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.xf summary::-webkit-details-marker{display:none}
+.xf summary::after{content:"+";color:#b3261e;font-size:22px;line-height:1}
+.xf details[open] summary::after{content:"\2212"}
+.xf details p{margin:8px 0 0;color:#6a5f49;font-size:15px}
+.xform{background:#fff9ea;border:3px solid #14284b;border-radius:4px;box-shadow:6px 6px 0 #d9c7a1;padding:26px}
+.xform label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#14284b}
+.xform input,.xform select,.xform textarea{width:100%;padding:11px 14px;border:1.5px solid #1c1a17;border-radius:4px;font-family:inherit;font-size:15px;background:#fff;color:#1c1a17}
+.xform textarea{height:96px;resize:vertical}
+.xform input:focus,.xform select:focus,.xform textarea:focus{outline:0;border-color:#b3261e}
+.xform button{margin-top:18px;width:100%;padding:13px;border:0;cursor:pointer;font-family:inherit;font-size:16px;font-weight:700;background:#b3261e;color:#fff;border-radius:4px;font-family:'Lalezar';font-size:20px;border:3px solid #1c1a17;box-shadow:4px 4px 0 #1c1a17;}
+.xform button:hover{filter:brightness(1.1)}
+.xok{margin-top:14px;color:#b3261e;font-weight:700;min-height:26px}
+.xinfo p{margin:0 0 10px;color:#6a5f49}
+.xinfo b{color:#14284b}
+.xph{display:inline-block;background:#fff;color:#1c1a17;border:1px dashed #b3261e;padding:0 10px;border-radius:6px;font-size:14px}
+@media(max-width:860px){.xg2,.xg3{grid-template-columns:1fr}.xs{padding:52px 6vw}.xt{font-size:14px;display:block;overflow-x:auto}}
+.xt th,.xt td{border-color:#d9c7a1}.xt{border:3px solid #14284b}.xav{border-radius:50%;background:#14284b;color:#ffd37a}.xs.alt{border-block:4px double #14284b}
+</style>
+</head>
+<body>
+
+<div class="stripe"></div>
+<div class="hd"><a class="lg" href="#"><i class="pole"></i>كُتّاب الأصالة</a><nav><a href="#sv">الدورات</a><a href="#bk">احجز مقعدك</a><a href="#gl">الخطوط</a><a href="#teachers">المعلمون</a><a href="#faq">أسئلة</a><a href="#contact">تواصل</a></nav><a class="bt" href="#bk">احجز</a></div>
+<div class="hero"><div><h1>خطٌّ <span>جميل</span></h1><p>مدرسة لتعليم الخط العربي بأصول الصنعة القديمة: قلم القصب، والحبر، والمسطرة، وصبر على التفاصيل. دورات للأطفال والكبار.</p><a class="bt" href="#bk">احجز مقعدك</a></div>
+<div class="badge"><div>دفعة جديدة<b>٨</b><hr>طلاب في الحلقة</div></div></div>
+<div class="stripe"></div>
+<section id="sv"><div class="t"><h2>الدورات والرسوم</h2></div>
+<div class="menu" id="menu"></div><div class="menu" style="margin-top:0;border-top:0;padding-top:0;box-shadow:8px 8px 0 var(--tan)"><div class="tot"><span>إجمالي الرسوم الشهرية</span><b id="tot">0 ج</b></div></div></section>
+<section class="bk" id="bk"><div class="t"><h2>احجز مقعدك</h2></div><div class="bw">
+<div class="step">١. اختر المعلم</div><div class="bar" id="bars"></div>
+<div class="step">٢. اختر موعد الحلقة</div><div class="tm" id="tm"></div>
+<div class="step">٣. اسمك</div><input class="nm" id="nm" placeholder="اكتب اسم الطالب">
+<div class="sum" id="sum">اختر المعلم والموعد وسنحجز لك المقعد.</div>
+<div style="text-align:center;margin-top:18px"><button class="bt" id="go">أكد الحجز</button></div></div></section>
+<section id="gl"><div class="t"><h2>الخطوط التي نعلّمها</h2></div><div class="gal"><div style="background:#14284b">النسخ</div><div style="background:#b3261e">الرقعة</div><div style="background:#1c1a17">الثلث</div><div style="background:#7b5e34">الديواني</div></div></section>
+
+<section class="xs alt" id="about"><div class="xw"><div class="xg2"><div><div class="xk">عن الكُتّاب</div><h2 class="xh">حرفة تُتعلم باليد</h2><p class="xp" style="max-width:none">كُتّاب الأصالة مدرسة صغيرة لتعليم الخط العربي بالطريقة التقليدية: يبدأ الطالب بالحروف المفردة ثم الوصل ثم الجمل، ويراجع المعلم كل لوحة على حدة.</p><p class="xp" style="max-width:none">نقبل الأطفال من ثماني سنوات والكبار، ونمنح في نهاية كل مستوى شهادة تقدير ولوحة يكتبها الطالب بنفسه.</p></div><div class="xst"><div><b>٨</b><span>طلاب كحد أقصى في الحلقة</span></div><div><b>٤</b><span>خطوط رئيسية</span></div><div><b>٣</b><span>مستويات لكل خط</span></div></div></div></div></section>
+<section class="xs" id="fees"><div class="xw"><div class="xk">الرسوم</div><h2 class="xh">جدول الرسوم</h2><p class="xp">الرسوم شهرية وتشمل الأقلام والورق الأساسي في الحلقة.</p><table class="xt"><tr><th>الدورة</th><th>المدة</th><th>الرسوم</th></tr><tr><td>خط النسخ للمبتدئين</td><td>8 حصص</td><td>300 ج.م</td></tr><tr><td>خط الرقعة</td><td>8 حصص</td><td>280 ج.م</td></tr><tr><td>خط الثلث</td><td>8 حصص</td><td>400 ج.م</td></tr><tr><td>الخط الديواني</td><td>8 حصص</td><td>450 ج.م</td></tr></table><div class="xn">الأسعار للعرض ويؤكدها مكتب الكُتّاب. تخفيض لمن يسجل في دورتين.</div></div></section>
+<section class="xs alt" id="teachers"><div class="xw"><div class="xk">المعلمون</div><h2 class="xh">أساتذة الخط</h2><p class="xp">خطاطون ومعلمون يجمعون بين الصنعة والتعليم.</p><div class="xg3"><div class="xc"><div class="xav">س</div><h3>الأستاذ سيد المنياوي</h3><small>خطاط وشيخ الحلقة</small><p>يعلّم النسخ والثلث ويشرف على لوحات التخرج.</p></div><div class="xc"><div class="xav">م</div><h3>الأستاذ مازن الحداد</h3><small>معلم الرقعة والديواني</small><p>يدرّب على السرعة والتكوين.</p></div><div class="xc"><div class="xav">ه</div><h3>الأستاذة هاجر لطفي</h3><small>معلمة الأطفال</small><p>تقدم حلقات الأطفال بالألعاب والتلوين قبل الكتابة.</p></div></div></div></section>
+<section class="xs" id="news"><div class="xw"><div class="xk">الأخبار</div><h2 class="xh">من الكُتّاب</h2><div class="xg3" style="margin-top:20px"><div class="xc"><small>نوفمبر ٢٠٢٦</small><h3>دفعة جديدة في ديسمبر</h3><p>فتح التسجيل في حلقات النسخ والرقعة للمبتدئين.</p></div><div class="xc"><small>نوفمبر ٢٠٢٦</small><h3>معرض لوحات الطلاب</h3><p>عرض ثلاثين لوحة كتبها طلاب الدفعة الماضية.</p></div><div class="xc"><small>أكتوبر ٢٠٢٦</small><h3>ورشة الأقلام والأحبار</h3><p>تعلم طريقة بري القلم وتحضير الحبر.</p></div></div></div></section>
+<section class="xs alt xf" id="faq"><div class="xw"><div class="xk">أسئلة شائعة</div><h2 class="xh">ما يسأل عنه الطلاب</h2><div style="max-width:820px;margin-top:20px"><details><summary>هل أحتاج لموهبة؟</summary><p>لا، الخط يتعلم بالتدريب والصبر، ونبدأ معك من أول حرف.</p></details><details><summary>ما الأدوات المطلوبة؟</summary><p>نوفر الأقلام والورق في الحلقة، ويمكنك شراء أدواتك الخاصة لاحقًا.</p></details><details><summary>كم يستغرق كل مستوى؟</summary><p>شهران تقريبًا بواقع حصة أسبوعيًا وتمارين في البيت.</p></details><details><summary>هل توجد حلقات للكبار؟</summary><p>نعم، حلقات مسائية للكبار منفصلة عن حلقات الأطفال.</p></details></div></div></section>
+<section class="xs" id="contact"><div class="xw"><div class="xg2"><div class="xinfo"><div class="xk">تواصل</div><h2 class="xh">اسألنا عن الحلقات</h2><p class="xp">اكتب لنا وسنرد عليك. البيانات التالية أماكن مؤقتة يستبدلها صاحب الكُتّاب.</p><p><b>الهاتف:</b> <span class="xph">[رقم هاتف الكُتّاب]</span></p><p><b>العنوان:</b> <span class="xph">[عنوان الكُتّاب]</span></p><p><b>البريد:</b> <span class="xph">[البريد الإلكتروني]</span></p></div><form class="xform" id="cf"><label>الاسم</label><input required name="n" autocomplete="name"><label>رقم الهاتف</label><input required name="p" inputmode="tel" placeholder="رقمك للتواصل"><label>الدورة المطلوبة</label><select name="s"><option>خط النسخ</option><option>خط الرقعة</option><option>خط الثلث</option><option>الخط الديواني</option><option>حلقة الأطفال</option></select><label>رسالتك</label><textarea name="m" required></textarea><button type="submit">أرسل</button><div class="xok" role="status"></div></form></div></div></section>
+<footer>كُتّاب الأصالة لتعليم الخط العربي<small>جميع الحقوق محفوظة. بيانات التواصل أماكن مؤقتة.</small></footer>
+<script>
+
+const S=[["خط النسخ للمبتدئين","الحروف والوصل",300],["خط الرقعة","السرعة والوضوح",280],["خط الثلث","للمتقدمين",400],["الخط الديواني","زخرفة وتركيب",450],["تحسين الخط للأطفال","من ثماني سنوات",250],["ورشة الزخرفة","ورشة أسبوعية",200]];
+const menu=document.getElementById('menu'),tot=document.getElementById('tot');
+S.forEach((s,i)=>{const l=document.createElement('label');l.className='sv';l.innerHTML=`<input type="checkbox" data-p="${s[2]}"><div><h3>${s[0]}</h3><small>${s[1]}</small></div><span class="d"></span><span class="p">${s[2]} ج</span>`;menu.appendChild(l)});
+menu.addEventListener('change',()=>{let t=0;menu.querySelectorAll('input:checked').forEach(c=>t+=+c.dataset.p);tot.textContent=t+' ج'});
+const B=[["الأستاذ سيد","النسخ والثلث","15 سنة"],["الأستاذ مازن","الرقعة والديواني","9 سنوات"],["الأستاذة هاجر","حلقة الأطفال","6 سنوات"]];let bi=-1,ti='';
+const bars=document.getElementById('bars'),tm=document.getElementById('tm'),sum=document.getElementById('sum');
+B.forEach((b,i)=>{const e=document.createElement('button');e.className='br';e.innerHTML=`<b>${b[0]}</b><small>${b[1]} - ${b[2]}</small>`;e.onclick=()=>{bi=i;bars.querySelectorAll('.br').forEach((x,j)=>x.classList.toggle('on',j==i));mkt()};bars.appendChild(e)});
+function mkt(){tm.innerHTML='';['10:00','11:00','12:00','4:00','5:00','6:00','7:00','8:00'].forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.disabled=bi>=0&&((i+bi*3)%4==1);b.onclick=()=>{ti=t;tm.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');upd()};tm.appendChild(b)});ti='';upd()}
+function upd(){sum.textContent=bi<0?'اختر المعلم والموعد وسنحجز لك المقعد.':ti?B[bi][0]+' الساعة '+ti+(tot.textContent!='0 ج'?' - الرسوم المتوقعة '+tot.textContent:''):'اختر الموعد المناسب.'}
+mkt();
+document.getElementById('go').onclick=()=>{if(bi<0||!ti){sum.textContent='اختر المعلم والموعد أولًا.';return}sum.textContent='تم حجز مقعد '+(document.getElementById('nm').value||'الطالب')+' مع '+B[bi][0]+' الساعة '+ti+'. بانتظارك في الحلقة.'};
+
+document.querySelectorAll('.xform').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const n=f.elements.n.value.trim();f.querySelector('.xok').textContent='شكرًا '+n+'، تم استلام رسالتك وسنرد عليك على الرقم الذي كتبته.';f.reset()}));
+</script>
+</body>
+</html>

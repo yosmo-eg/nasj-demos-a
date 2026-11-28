@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أكاديمية إتقان للتدريب الهندسي والتقني</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bp:#0d3b8c;--bp2:#0a2f70;--ln:#ffffff2e;--w:#f2f6ff;--y:#ffd23f;--mu:#a9c1ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bp);background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px),linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px;color:var(--w);font-family:'Noto Sans Arabic',sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'Space Mono',monospace;letter-spacing:1px}
+.hd{display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;border-bottom:2px solid var(--w);background:var(--bp2);position:sticky;top:0;z-index:10}
+.lg{font-weight:800;font-size:24px;display:flex;align-items:center;gap:12px}
+.lg svg{width:34px;height:34px;stroke:var(--y);fill:none;stroke-width:2.5}
+.hd nav a{margin-inline-start:24px;font-size:14px;color:var(--mu)}
+.hd nav a:hover{color:var(--y)}
+.bt{display:inline-block;border:2px solid var(--y);color:var(--y);padding:10px 26px;font-weight:600;font-family:inherit;background:transparent;cursor:pointer;transition:.2s;font-size:15px}
+.bt:hover,.bt.f{background:var(--y);color:var(--bp2)}
+.bt.f:hover{background:#fff;border-color:#fff}
+.hero{padding:70px 5vw 60px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:80vh}
+.hero .tag{font-size:12px;color:var(--y);border:1px solid var(--y);display:inline-block;padding:2px 12px;margin-bottom:20px}
+.hero h1{font-size:clamp(40px,6vw,82px);line-height:1.2;font-weight:800}
+.hero h1 span{color:var(--y)}
+.hero p{max-width:480px;margin:20px 0 30px;color:var(--mu);font-size:18px}
+.plan{border:2px solid var(--w);background:#0a2f70cc;padding:24px;position:relative}
+.plan::before{content:"A-01 / PLAN";position:absolute;top:-12px;right:20px;background:var(--bp);padding:0 10px;font-family:'Space Mono';font-size:12px;color:var(--y)}
+.plan svg{width:100%;display:block}
+.plan .d{stroke-dasharray:600;stroke-dashoffset:600;animation:dw 3.5s ease forwards}
+@keyframes dw{to{stroke-dashoffset:0}}
+.dim{display:flex;justify-content:space-between;font-family:'Space Mono';font-size:12px;color:var(--mu);margin-top:10px;border-top:1px solid var(--ln);padding-top:8px}
+section{padding:80px 5vw}
+.sl{font-family:'Space Mono';color:var(--y);font-size:13px;margin-bottom:6px}
+h2{font-size:42px;font-weight:800;margin-bottom:34px;line-height:1.3}
+.srv{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--w);background:#0a2f70b8}
+.srv div{padding:30px 24px;border-inline-start:1px solid var(--w);transition:.25s}
+.srv div:first-child{border:0}
+.srv div:hover{background:var(--y);color:var(--bp2)}
+.srv div:hover .n,.srv div:hover p{color:var(--bp2)}
+.srv .n{font-family:'Space Mono';color:var(--y);font-size:13px}
+.srv h3{font-size:22px;margin:8px 0}
+.srv p{font-size:14px;color:var(--mu)}
+.flt{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.fb{background:transparent;border:1px solid var(--w);color:var(--w);padding:6px 20px;font-family:inherit;cursor:pointer;font-size:14px}
+.fb.on{background:var(--w);color:var(--bp2)}
+.pj{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pc{border:2px solid var(--w);background:#0a2f70d0;animation:fd .4s}
+@keyframes fd{from{opacity:0;transform:translateY(10px)}}
+.pc .v{height:170px;border-bottom:2px solid var(--w);display:grid;place-items:center;background:repeating-linear-gradient(45deg,transparent 0 10px,#ffffff08 10px 11px)}
+.pc .v svg{width:60%;height:80%;stroke:var(--w);fill:none;stroke-width:2}
+.pc .b{padding:18px}
+.pc .b small{font-family:'Space Mono';color:var(--y);font-size:12px}
+.pc h3{font-size:20px}
+.pc p{font-size:13.5px;color:var(--mu)}
+.cl{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--w);background:#0a2f70d8}
+.cl>div{padding:40px}
+.cl>div:first-child{border-inline-end:2px solid var(--w)}
+.row{margin-bottom:22px}
+.row label{display:flex;justify-content:space-between;font-size:14px;color:var(--mu);margin-bottom:6px}
+.row label b{font-family:'Space Mono';color:var(--y)}
+input[type=range]{width:100%;accent-color:var(--y)}
+select{width:100%;background:var(--bp2);color:var(--w);border:2px solid var(--w);padding:10px;font-family:inherit;font-size:15px}
+.seg{display:flex}
+.seg button{flex:1;background:transparent;border:2px solid var(--w);color:var(--w);padding:9px;font-family:inherit;cursor:pointer;margin-inline-start:-2px}
+.seg button.on{background:var(--y);border-color:var(--y);color:var(--bp2);font-weight:600}
+.out{display:flex;flex-direction:column;justify-content:center;text-align:center}
+.out small{color:var(--mu)}
+.out b{font-family:'Space Mono';font-size:clamp(34px,4.4vw,56px);color:var(--y);display:block;line-height:1.3}
+.out hr{border:0;border-top:1px dashed var(--ln);margin:18px 0}
+.out p{font-size:13px;color:var(--mu)}
+footer{border-top:2px solid var(--w);background:var(--bp2);padding:26px 5vw;display:flex;justify-content:space-between;color:var(--mu);font-size:13px;flex-wrap:wrap;gap:6px}
+footer small{opacity:.7}
+@media(max-width:860px){.hero,.cl{grid-template-columns:1fr}.srv{grid-template-columns:1fr 1fr}.srv div:nth-child(3){border-inline-start:0}.srv div:nth-child(n+3){border-top:1px solid var(--w)}.pj{grid-template-columns:1fr}.hd nav{display:none}.cl>div:first-child{border:0;border-bottom:2px solid var(--w)}.cl>div{padding:24px}h2{font-size:32px}}
+.xs{padding:72px 5vw;max-width:none;margin:0;background:#0a2f70;color:#f2f6ff;font-family:'Noto Sans Arabic',sans-serif;line-height:1.9;font-size:16px;text-align:right;direction:rtl;position:relative}
+.xs.alt{background:#0d3b8c}
+.xw{max-width:1100px;margin:auto}
+.xh{font-family:'Noto Sans Arabic',sans-serif;font-size:clamp(28px,4vw,40px);line-height:1.35;margin:0 0 10px;color:#f2f6ff;font-weight:800}
+.xk{font-size:13px;letter-spacing:1px;color:#ffd23f;margin:0 0 6px;font-weight:700}
+.xp{color:#a9c1ee;max-width:720px;margin:0 0 26px}
+.xg2{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.xg3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.xc{background:#0a2f70d8;border:2px solid #f2f6ff;border-radius:0;padding:24px;color:#f2f6ff}
+.xc h3{font-family:'Noto Sans Arabic',sans-serif;font-size:21px;margin:8px 0 4px;color:#f2f6ff;line-height:1.5}
+.xc p{color:#a9c1ee;font-size:15px;margin:0}
+.xc small{color:#ffd23f;font-weight:700;font-size:13px}
+.xav{width:60px;height:60px;border-radius:50%;background:#ffd23f;color:#0a2f70;display:grid;place-items:center;font-family:'Noto Sans Arabic',sans-serif;font-size:26px;font-weight:700}
+.xst{display:grid;gap:14px}
+.xst div{background:#0a2f70d8;border:2px solid #f2f6ff;border-radius:0;padding:18px 22px}
+.xst b{display:block;font-family:'Noto Sans Arabic',sans-serif;font-size:34px;color:#ffd23f;line-height:1.2}
+.xst span{color:#a9c1ee;font-size:14px}
+.xt{width:100%;border-collapse:collapse;background:#0a2f70d8;border:2px solid #f2f6ff;border-radius:0;overflow:hidden}
+.xt th,.xt td{padding:14px 18px;text-align:right;border-bottom:1px solid #ffffff40;font-size:15px}
+.xt th{background:#ffd23f;color:#0a2f70;font-family:'Noto Sans Arabic',sans-serif;font-weight:700}
+.xt tr:last-child td{border-bottom:0}
+.xt td:last-child{font-weight:700;color:#ffd23f;white-space:nowrap}
+.xn{font-size:13px;color:#a9c1ee;margin-top:12px}
+.xf details{background:#0a2f70d8;border:2px solid #f2f6ff;border-radius:0;padding:14px 22px;margin-bottom:12px}
+.xf summary{cursor:pointer;font-weight:700;color:#f2f6ff;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.xf summary::-webkit-details-marker{display:none}
+.xf summary::after{content:"+";color:#ffd23f;font-size:22px;line-height:1}
+.xf details[open] summary::after{content:"\2212"}
+.xf details p{margin:8px 0 0;color:#a9c1ee;font-size:15px}
+.xform{background:#0a2f70d8;border:2px solid #f2f6ff;border-radius:0;padding:26px}
+.xform label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#f2f6ff}
+.xform input,.xform select,.xform textarea{width:100%;padding:11px 14px;border:1.5px solid #ffffff40;border-radius:0;font-family:inherit;font-size:15px;background:#0a2f70;color:#f2f6ff}
+.xform textarea{height:96px;resize:vertical}
+.xform input:focus,.xform select:focus,.xform textarea:focus{outline:0;border-color:#ffd23f}
+.xform button{margin-top:18px;width:100%;padding:13px;border:0;cursor:pointer;font-family:inherit;font-size:16px;font-weight:700;background:#ffd23f;color:#0a2f70;border-radius:0;}
+.xform button:hover{filter:brightness(1.1)}
+.xok{margin-top:14px;color:#ffd23f;font-weight:700;min-height:26px}
+.xinfo p{margin:0 0 10px;color:#a9c1ee}
+.xinfo b{color:#f2f6ff}
+.xph{display:inline-block;background:#0a2f70;color:#f2f6ff;border:1px dashed #ffd23f;padding:0 10px;border-radius:6px;font-size:14px}
+@media(max-width:860px){.xg2,.xg3{grid-template-columns:1fr}.xs{padding:52px 6vw}.xt{font-size:14px;display:block;overflow-x:auto}}
+.xs,.xs.alt{background:transparent}.xk{font-family:'Space Mono',monospace}.xt{border:2px solid #f2f6ff}.xt td:last-child{color:#ffd23f}.xform select option{background:#0a2f70}
+</style>
+</head>
+<body>
+
+<div class="hd"><a class="lg" href="#"><svg viewBox="0 0 40 40"><rect x="5" y="5" width="30" height="30"/><path d="M5 20h30M20 5v30"/></svg>إتقان</a><nav><a href="#srv">البرامج</a><a href="#pj">المشروعات</a><a href="#cl">حاسبة الرسوم</a><a href="#teachers">المدربون</a><a href="#faq">أسئلة</a><a href="#contact">تواصل</a></nav><a class="bt" href="#cl">احسب رسومك</a></div>
+<div class="hero"><div><span class="tag mono">TRAINING ACADEMY</span><h1>نحوّل <span>المهارة</span> إلى مهنة تقف على أرض صلبة</h1><p>أكاديمية إتقان للتدريب الهندسي والتقني: دورات عملية في الرسم الهندسي والكهرباء والسباكة والتشطيبات، بمدربين من الميدان.</p><a class="bt f" href="#cl">احسب رسوم دورتك</a> <a class="bt" href="#pj">شاهد مشروعات الطلاب</a></div>
+<div class="plan"><svg viewBox="0 0 400 270" fill="none" stroke="#f2f6ff" stroke-width="2.5"><g class="d"><rect x="20" y="20" width="360" height="230"/><path d="M20 130h150M170 20v110M240 20v70h140M240 90v160M240 170h140M100 250v-60h70v60"/></g><g stroke="#ffd23f" stroke-width="1.5" class="d"><path d="M20 8h360M20 4v8M380 4v8M392 20v230M388 20h8M388 250h8"/></g><g fill="#ffd23f" font-family="Space Mono" font-size="11" stroke="none"><text x="190" y="6">12.00 m</text><text x="326" y="148">LAB</text><text x="60" y="80">CLASS</text><text x="290" y="60">OFFICE</text></g></svg><div class="dim"><span>SCALE 1:100</span><span>REV 04</span><span>2026</span></div></div></div>
+<section id="srv"><div class="sl mono">01 / PROGRAMS</div><h2>برامجنا التدريبية</h2><div class="srv"><div><span class="n">P-01</span><h3>الرسم الهندسي</h3><p>قراءة المخططات ورسمها بالحاسوب من الصفر.</p></div><div><span class="n">P-02</span><h3>التركيبات الكهربائية</h3><p>دوائر وتمديدات وصيانة منزلية آمنة.</p></div><div><span class="n">P-03</span><h3>السباكة والتأسيس</h3><p>شبكات المياه والصرف وتشغيل المعدات.</p></div><div><span class="n">P-04</span><h3>التشطيبات وإدارة الموقع</h3><p>دهانات وبلاط وجبس مع أساسيات إدارة الأعمال.</p></div></div></section>
+<section id="pj"><div class="sl mono">02 / PROJECTS</div><h2>مشروعات الطلاب</h2><div class="flt" id="fl"></div><div class="pj" id="pjl"></div></section>
+<section id="cl"><div class="sl mono">03 / FEES</div><h2>حاسبة رسوم الدورة</h2>
+<div class="cl"><div><div class="row"><label>حصص في الأسبوع <b id="av">3</b></label><input type="range" id="ar" min="1" max="6" step="1" value="3"></div><div class="row"><label>مدة الدورة بالأسابيع <b id="fv">12</b></label><input type="range" id="fr" min="4" max="48" step="2" value="12"></div><div class="row"><label>نمط الحضور</label><select id="ty"><option value="1">حضوري بالورشة</option><option value="0.7">أونلاين</option><option value="0.85">مختلط</option></select></div><div class="row"><label>مستوى الدورة</label><div class="seg" id="sg"><button data-v="120">مبتدئ</button><button data-v="160" class="on">متوسط</button><button data-v="210">متقدم</button></div></div></div>
+<div class="out"><small>إجمالي رسوم الدورة</small><b id="tot">0</b><small>جنيه مصري تقريبًا</small><hr><small>قسط شهري (يمكن التقسيط على شهور الدورة)</small><b style="font-size:30px" id="fee">0</b><p>تقدير أولي يؤكده مكتب التسجيل، وقد تختلف الرسوم حسب التخصص.</p></div></div></section>
+
+<section class="xs" id="about"><div class="xw"><div class="xg2"><div><div class="xk">ABOUT / عن الأكاديمية</div><h2 class="xh">ورشة قبل أن تكون قاعة</h2><p class="xp" style="max-width:none">أكاديمية إتقان تعلّم المهارات الفنية بالتطبيق في الورش، من قراءة المخطط إلى تنفيذ التمديدات. يقود كل برنامج مدرب عمل سنوات في الموقع.</p><p class="xp" style="max-width:none">نقبل الدارسين من سن ستة عشر عامًا، ونمنح شهادة إتمام تدريب من الأكاديمية، ونساعد المتميزين في الوصول إلى فرص تدريب ميداني.</p></div><div class="xst"><div><b>٦٠٪</b><span>من الوقت تدريب عملي</span></div><div><b>١٢</b><span>طالبًا كحد أقصى في الورشة</span></div><div><b>٤</b><span>برامج رئيسية</span></div></div></div></div></section>
+<section class="xs" id="fees"><div class="xw"><div class="xk">FEES / الرسوم</div><h2 class="xh">رسوم البرامج</h2><p class="xp">رسوم واضحة وفق البرنامج، وتقسّط على مدة الدورة.</p><table class="xt"><tr><th>البرنامج</th><th>المدة</th><th>الرسوم</th></tr><tr><td>الرسم الهندسي</td><td>12 أسبوعًا</td><td>7,200 ج.م</td></tr><tr><td>التركيبات الكهربائية</td><td>10 أسابيع</td><td>6,500 ج.م</td></tr><tr><td>السباكة والتأسيس</td><td>10 أسابيع</td><td>6,000 ج.م</td></tr><tr><td>التشطيبات وإدارة الموقع</td><td>16 أسبوعًا</td><td>9,800 ج.م</td></tr></table><div class="xn">الأرقام للعرض وتحددها الأكاديمية عند التسجيل. للمجموعات خصم خاص.</div></div></section>
+<section class="xs" id="teachers"><div class="xw"><div class="xk">INSTRUCTORS / المدربون</div><h2 class="xh">مدربون من الميدان</h2><p class="xp">يجمعون بين الخبرة العملية وتبسيط الشرح.</p><div class="xg3"><div class="xc"><div class="xav">ه</div><h3>م. هشام النحاس</h3><small>مدرب الرسم الهندسي</small><p>مهندس مدني عمل في مكاتب التصميم وتدريب الطلاب.</p></div><div class="xc"><div class="xav">ر</div><h3>أ. ربيع الجمل</h3><small>مدرب التركيبات الكهربائية</small><p>فني كهرباء بخبرة ميدانية طويلة في المباني السكنية.</p></div><div class="xc"><div class="xav">س</div><h3>م. سلمى عوض</h3><small>مدربة إدارة الموقع</small><p>مهندسة تشطيبات تدرّب على الجداول والكميات.</p></div></div></div></section>
+<section class="xs" id="news"><div class="xw"><div class="xk">NEWS / الأخبار</div><h2 class="xh">من الأكاديمية</h2><div class="xg3" style="margin-top:20px"><div class="xc"><small>نوفمبر ٢٠٢٦</small><h3>دفعة جديدة في ديسمبر</h3><p>فتح التسجيل في برامج الرسم والكهرباء بمجموعات صغيرة.</p></div><div class="xc"><small>نوفمبر ٢٠٢٦</small><h3>زيارة ميدانية لموقع تحت الإنشاء</h3><p>تدريب الطلاب على قراءة المخطط في الموقع الفعلي.</p></div><div class="xc"><small>أكتوبر ٢٠٢٦</small><h3>معرض مشروعات التخرج</h3><p>عرض الطلاب نماذج مشروعاتهم أمام الأهالي وأصحاب الشركات.</p></div></div></div></section>
+<section class="xs  xf" id="faq"><div class="xw"><div class="xk">FAQ / أسئلة</div><h2 class="xh">أسئلة شائعة</h2><div style="max-width:820px;margin-top:20px"><details><summary>هل أحتاج خبرة سابقة؟</summary><p>لا، البرامج تبدأ من الصفر، وهناك مستويات متقدمة لمن لديه خبرة.</p></details><details><summary>هل هناك شهادة؟</summary><p>نمنح شهادة إتمام تدريب من الأكاديمية بعد اجتياز التقييم العملي.</p></details><details><summary>هل يمكن التقسيط؟</summary><p>نعم، تقسّط الرسوم على أشهر الدورة، ويوضح مكتب التسجيل التفاصيل.</p></details><details><summary>هل توجد فرص عمل؟</summary><p>نعرض شهادات المتميزين على شركات ومقاولين نتعامل معهم، دون ضمان وظيفة.</p></details></div></div></section>
+<section class="xs" id="contact"><div class="xw"><div class="xg2"><div class="xinfo"><div class="xk">CONTACT / تواصل</div><h2 class="xh">سجّل في دورتك</h2><p class="xp">اكتب لنا وسيتواصل معك مكتب التسجيل. البيانات التالية أماكن مؤقتة يستبدلها صاحب الأكاديمية.</p><p><b>الهاتف:</b> <span class="xph">[رقم هاتف الأكاديمية]</span></p><p><b>العنوان:</b> <span class="xph">[عنوان الأكاديمية]</span></p><p><b>البريد:</b> <span class="xph">[البريد الإلكتروني]</span></p></div><form class="xform" id="cf"><label>الاسم</label><input required name="n" autocomplete="name"><label>رقم الهاتف</label><input required name="p" inputmode="tel" placeholder="رقمك للتواصل"><label>البرنامج المطلوب</label><select name="s"><option>الرسم الهندسي</option><option>التركيبات الكهربائية</option><option>السباكة والتأسيس</option><option>التشطيبات وإدارة الموقع</option></select><label>رسالتك</label><textarea name="m" required></textarea><button type="submit">أرسل الطلب</button><div class="xok" role="status"></div></form></div></div></section>
+<footer><span>أكاديمية إتقان للتدريب الهندسي والتقني</span><small>جميع الحقوق محفوظة. بيانات التواصل أماكن مؤقتة.</small></footer>
+<script>
+
+const J=[["ورشة رسم مخطط فيلا","الرسم الهندسي","مشروع جماعي - 6 طلاب","M10 80V40l50-25 50 25v40zM40 80V55h20v25"],["تمديد دائرة كهربائية لشقة","الكهرباء","لوحة تحكم - 8 دوائر","M25 80V10h60v70M35 22h12M60 22h12M35 40h12M60 40h12M35 58h12M60 58h12"],["شبكة مياه لحمام","السباكة","نموذج تدريب - 3 نقاط","M5 80V30h100v50M5 30l10-14h80l10 14M20 80V50h20v30M60 50h30v20H60z"],["جدول كميات لمبنى","إدارة الموقع","مشروع تخرج - 4 طلاب","M5 80V35l50-22 50 22v45zM25 80V55h60v25M55 55v25"],["لوحة قراءة مخططات","الرسم الهندسي","معرض الأكاديمية","M15 80V20h80v60M55 32v28M41 46h28"],["تشطيب غرفة نموذجية","التشطيبات","جبس ودهان وبلاط","M5 80V40h40V25h20v15h40v40M15 55h12M35 55h12M65 55h12M85 55h12"]];
+const fl=document.getElementById('fl'),pj=document.getElementById('pjl');
+function sp(c){fl.querySelectorAll('.fb').forEach(b=>b.classList.toggle('on',b.textContent==c));pj.innerHTML=J.filter(j=>c=='الكل'||j[1]==c).map((j,i)=>`<div class="pc"><div class="v"><svg viewBox="0 0 110 90"><path d="${j[3]}"/></svg></div><div class="b"><small>PRJ-${String(J.indexOf(j)+1).padStart(3,'0')}</small><h3>${j[0]}</h3><p>${j[2]}</p></div></div>`).join('')}
+['الكل','الرسم الهندسي','الكهرباء','السباكة','إدارة الموقع','التشطيبات'].forEach(c=>{const b=document.createElement('button');b.className='fb';b.textContent=c;b.onclick=()=>sp(c);fl.appendChild(b)});sp('الكل');
+const $=i=>document.getElementById(i);let rate=160;
+function calc(){const w=+$('ar').value,wk=+$('fr').value;$('av').textContent=w;$('fv').textContent=wk;const total=Math.round(w*wk*rate*(+$('ty').value)/100)*100;$('tot').textContent=total.toLocaleString('en');$('fee').textContent=(Math.round(total/Math.max(1,Math.ceil(wk/4))/10)*10).toLocaleString('en')}
+['ar','fr','ty'].forEach(i=>$(i).oninput=calc);
+$('sg').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('sg').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');rate=+b.dataset.v;calc()});calc();
+
+document.querySelectorAll('.xform').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const n=f.elements.n.value.trim();f.querySelector('.xok').textContent='شكرًا '+n+'، تم استلام رسالتك وسنرد عليك على الرقم الذي كتبته.';f.reset()}));
+</script>
+</body>
+</html>

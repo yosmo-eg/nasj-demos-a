@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منصة دروب للدورات التعليمية</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#12a15c;--gd:#0b6b3c;--gl:#e7f7ee;--r:#e5484d;--bg:#f6f9f7;--tx:#16241d;--mu:#68796f;--ln:#e1ebe5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Rubik',sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.tb{background:var(--gd);color:#d6f1e2;font-size:13px;text-align:center;padding:6px}
+.hd{background:#fff;border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:20}
+.hi{max-width:1200px;margin:auto;padding:14px 22px;display:flex;align-items:center;gap:22px}
+.lg{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:var(--gd)}
+.cross{width:34px;height:34px;border-radius:10px;background:var(--g);position:relative}
+.cross::before,.cross::after{content:"";position:absolute;background:#fff;border-radius:2px}
+.cross::before{width:18px;height:6px;top:14px;right:8px}.cross::after{width:6px;height:18px;top:8px;right:14px}
+.sr{flex:1;position:relative}
+.sr input{width:100%;padding:12px 46px 12px 16px;border-radius:14px;border:1.5px solid var(--ln);background:var(--bg);font-family:inherit;font-size:15px}
+.sr input:focus{outline:0;border-color:var(--g);background:#fff}
+.sr svg{position:absolute;right:15px;top:13px;width:20px;stroke:var(--mu);fill:none;stroke-width:2}
+.cb{background:var(--g);color:#fff;border:0;padding:11px 20px;border-radius:14px;font-family:inherit;font-weight:500;cursor:pointer;font-size:15px}
+.cb span{background:#fff;color:var(--gd);border-radius:20px;padding:0 8px;margin-inline-start:6px;font-size:13px}
+.wr{max-width:1200px;margin:auto;padding:0 22px}
+.hero{margin:26px auto;display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+.hb{background:linear-gradient(120deg,var(--gd),var(--g));color:#fff;border-radius:28px;padding:44px;position:relative;overflow:hidden}
+.hb::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;border:50px solid #ffffff12;left:-80px;bottom:-120px}
+.hb h1{font-size:40px;line-height:1.35;font-weight:600;max-width:420px}
+.hb p{opacity:.85;margin:12px 0 22px;max-width:380px}
+.hb a{background:#fff;color:var(--gd);padding:11px 26px;border-radius:30px;font-weight:600;display:inline-block}
+.sd{display:grid;gap:18px}
+.sc{background:#fff;border:1px solid var(--ln);border-radius:24px;padding:22px 26px;display:flex;gap:16px;align-items:center}
+.sc i{width:50px;height:50px;border-radius:16px;background:var(--gl);display:grid;place-items:center;flex:none}
+.sc i svg{width:26px;stroke:var(--g);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sc b{display:block;font-size:17px}.sc span{font-size:13px;color:var(--mu)}
+.cats{display:flex;gap:10px;overflow-x:auto;padding:8px 0 20px}
+.ct{flex:none;background:#fff;border:1.5px solid var(--ln);border-radius:30px;padding:8px 22px;font-family:inherit;font-size:15px;cursor:pointer;color:var(--tx);transition:.2s}
+.ct.on{background:var(--g);border-color:var(--g);color:#fff}
+.sh{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 14px}
+.sh h2{font-size:24px;font-weight:600}.sh span{font-size:14px;color:var(--mu)}
+.gr{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pd{background:#fff;border:1px solid var(--ln);border-radius:22px;padding:16px;transition:.25s;display:flex;flex-direction:column}
+.pd:hover{box-shadow:0 14px 30px #12a15c1f;transform:translateY(-4px);border-color:#b8e3cb}
+.pd .im{height:120px;border-radius:16px;background:var(--gl);display:grid;place-items:center;margin-bottom:12px;position:relative}
+.pd .im svg{width:64px}
+.pd .tg{position:absolute;top:8px;right:8px;background:var(--r);color:#fff;font-size:11px;padding:1px 10px;border-radius:20px}
+.pd h3{font-size:15px;font-weight:500;line-height:1.5}
+.pd small{color:var(--mu);font-size:12px}
+.pd .ft{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px}
+.pd .ft b{font-size:18px;color:var(--gd)}
+.pd .ft button{background:var(--gl);border:0;color:var(--gd);padding:7px 16px;border-radius:12px;font-family:inherit;font-weight:500;cursor:pointer;font-size:14px;transition:.2s}
+.pd .ft button:hover{background:var(--g);color:#fff}
+.none{grid-column:1/-1;text-align:center;color:var(--mu);padding:40px}
+.rf{background:#fff;border:1px solid var(--ln);border-radius:28px;padding:34px;margin:50px auto;display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center}
+.rf h2{font-size:28px}.rf p{color:var(--mu);margin-top:6px}
+.rf form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rf input,.rf select{padding:12px 14px;border-radius:12px;border:1.5px solid var(--ln);font-family:inherit;font-size:15px;background:var(--bg);width:100%}
+.rf .fw{grid-column:1/-1}
+.rf button{background:var(--g);color:#fff;border:0;padding:13px;border-radius:12px;font-family:inherit;font-weight:600;cursor:pointer;font-size:16px}
+.rf .m{grid-column:1/-1;color:var(--g);font-weight:500;min-height:24px}
+.dw{position:fixed;top:0;bottom:0;left:0;width:min(370px,100%);background:#fff;z-index:50;transform:translateX(-105%);transition:.3s;padding:24px;display:flex;flex-direction:column;box-shadow:8px 0 40px #0003}
+.dw.on{transform:none}
+.dw h3{display:flex;justify-content:space-between;font-size:20px}
+.dw h3 button{border:0;background:none;font-size:26px;cursor:pointer}
+.ls{flex:1;overflow:auto;margin:14px 0}
+.ln{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--ln);font-size:15px}
+.ln button{width:26px;height:26px;border-radius:8px;border:1px solid var(--ln);background:#fff;cursor:pointer}
+.ov{position:fixed;inset:0;background:#0006;z-index:40;opacity:0;pointer-events:none;transition:.3s}.ov.on{opacity:1;pointer-events:auto}
+.dw .tt{display:flex;justify-content:space-between;font-weight:600;font-size:19px;margin-bottom:12px}
+.dw .cb{width:100%;padding:13px}
+.nt{font-size:12px;color:var(--mu);margin-top:8px;text-align:center}
+footer{background:#fff;border-top:1px solid var(--ln);text-align:center;padding:26px;color:var(--mu);font-size:14px}
+footer small{display:block;font-size:12px;opacity:.7}
+@media(max-width:900px){.hero,.rf{grid-template-columns:1fr}.gr{grid-template-columns:repeat(2,1fr)}.hb{padding:28px}.hb h1{font-size:30px}.lg span{display:none}.hi{gap:10px}}
+.xs{padding:72px 5vw;max-width:none;margin:0;background:#f6f9f7;color:#16241d;font-family:'Rubik',sans-serif;line-height:1.9;font-size:16px;text-align:right;direction:rtl;position:relative}
+.xs.alt{background:#e7f7ee}
+.xw{max-width:1100px;margin:auto}
+.xh{font-family:'Rubik',sans-serif;font-size:clamp(28px,4vw,40px);line-height:1.35;margin:0 0 10px;color:#0b6b3c;font-weight:600}
+.xk{font-size:13px;letter-spacing:1px;color:#12a15c;margin:0 0 6px;font-weight:700}
+.xp{color:#68796f;max-width:720px;margin:0 0 26px}
+.xg2{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.xg3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.xc{background:#fff;border:1px solid #e1ebe5;border-radius:22px;padding:24px;color:#16241d}
+.xc h3{font-family:'Rubik',sans-serif;font-size:21px;margin:8px 0 4px;color:#0b6b3c;line-height:1.5}
+.xc p{color:#68796f;font-size:15px;margin:0}
+.xc small{color:#12a15c;font-weight:700;font-size:13px}
+.xav{width:60px;height:60px;border-radius:50%;background:#12a15c;color:#fff;display:grid;place-items:center;font-family:'Rubik',sans-serif;font-size:26px;font-weight:700}
+.xst{display:grid;gap:14px}
+.xst div{background:#fff;border:1px solid #e1ebe5;border-radius:22px;padding:18px 22px}
+.xst b{display:block;font-family:'Rubik',sans-serif;font-size:34px;color:#12a15c;line-height:1.2}
+.xst span{color:#68796f;font-size:14px}
+.xt{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e1ebe5;border-radius:22px;overflow:hidden}
+.xt th,.xt td{padding:14px 18px;text-align:right;border-bottom:1px solid #e1ebe5;font-size:15px}
+.xt th{background:#12a15c;color:#fff;font-family:'Rubik',sans-serif;font-weight:700}
+.xt tr:last-child td{border-bottom:0}
+.xt td:last-child{font-weight:700;color:#12a15c;white-space:nowrap}
+.xn{font-size:13px;color:#68796f;margin-top:12px}
+.xf details{background:#fff;border:1px solid #e1ebe5;border-radius:22px;padding:14px 22px;margin-bottom:12px}
+.xf summary{cursor:pointer;font-weight:700;color:#0b6b3c;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.xf summary::-webkit-details-marker{display:none}
+.xf summary::after{content:"+";color:#12a15c;font-size:22px;line-height:1}
+.xf details[open] summary::after{content:"\2212"}
+.xf details p{margin:8px 0 0;color:#68796f;font-size:15px}
+.xform{background:#fff;border:1px solid #e1ebe5;border-radius:22px;padding:26px}
+.xform label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#0b6b3c}
+.xform input,.xform select,.xform textarea{width:100%;padding:11px 14px;border:1.5px solid #e1ebe5;border-radius:12px;font-family:inherit;font-size:15px;background:#f6f9f7;color:#16241d}
+.xform textarea{height:96px;resize:vertical}
+.xform input:focus,.xform select:focus,.xform textarea:focus{outline:0;border-color:#12a15c}
+.xform button{margin-top:18px;width:100%;padding:13px;border:0;cursor:pointer;font-family:inherit;font-size:16px;font-weight:700;background:#12a15c;color:#fff;border-radius:12px;}
+.xform button:hover{filter:brightness(1.1)}
+.xok{margin-top:14px;color:#12a15c;font-weight:700;min-height:26px}
+.xinfo p{margin:0 0 10px;color:#68796f}
+.xinfo b{color:#0b6b3c}
+.xph{display:inline-block;background:#f6f9f7;color:#16241d;border:1px dashed #12a15c;padding:0 10px;border-radius:6px;font-size:14px}
+@media(max-width:860px){.xg2,.xg3{grid-template-columns:1fr}.xs{padding:52px 6vw}.xt{font-size:14px;display:block;overflow-x:auto}}
+.xs{padding:60px 22px}.xs .xw{max-width:1200px}
+</style>
+</head>
+<body>
+
+<div class="tb">خصم 15% عند تسجيلك في ثلاث دورات أو أكثر</div>
+<div class="hd"><div class="hi"><a class="lg" href="#"><i class="cross"></i><span>منصة دروب</span></a><div class="sr"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" placeholder="ابحث عن دورة أو مهارة"></div><button class="cb" id="cb">دوراتي<span id="cn">0</span></button></div></div>
+<div class="wr">
+<div class="hero"><div class="hb"><h1>تعلّم ما تحتاجه، بالسرعة التي تناسبك</h1><p>منصة دروب: دورات مسجلة وحصص مباشرة في اللغات والبرمجة والمهارات الدراسية، مع مدربين متابعين.</p><a href="#rf">اطلب دورة غير موجودة</a></div>
+<div class="sd"><div class="sc"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="13" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></i><div><b>حصص مباشرة أسبوعيًا</b><span>مع تسجيلها لمن فاتته</span></div></div><div class="sc"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b>تعلم في أي وقت</b><span>الدروس متاحة طوال أيام الأسبوع</span></div></div></div></div>
+<div class="cats" id="cats"></div>
+<div class="sh"><h2 id="ttl">كل المنتجات</h2><span id="cnt"></span></div>
+<div class="gr" id="gr"></div>
+<div class="rf" id="rf"><div><h2>لم تجد الدورة التي تريدها؟</h2><p>اكتب اسم الدورة أو المهارة وسنبحث عن مدرب مناسب ونخبرك عند فتح الدورة.</p></div>
+<form id="f"><input class="fw" required placeholder="الاسم" id="fn"><input required placeholder="اسم الدورة أو المهارة" id="fd"><select><option>مبتدئ</option><option>متوسط</option><option>متقدم</option></select><button class="fw">إرسال الطلب</button><div class="m" id="fm"></div></form></div></div>
+
+<section class="xs" id="about"><div class="xw"><div class="xg2"><div><div class="xk">عن المنصة</div><h2 class="xh">تعلم منظم بدل التشتت</h2><p class="xp" style="max-width:none">منصة دروب تجمع دورات قصيرة ومتدرجة في اللغات والبرمجة والمهارات الدراسية. كل دورة لها هدف واضح وتمارين وتقييم في نهايتها.</p><p class="xp" style="max-width:none">المدرب يتابع الطلاب في مجموعة محادثة، ويرد على الأسئلة خلال يوم عمل، وتحصل في النهاية على شهادة إتمام من المنصة.</p></div><div class="xst"><div><b>٤٠</b><span>دورة في ثلاثة مجالات</span></div><div><b>٢٤</b><span>ساعة متوسط طول الدورة</span></div><div><b>٢٤ س</b><span>أقصى وقت لرد المدرب</span></div></div></div></div></section>
+<section class="xs alt" id="fees"><div class="xw"><div class="xk">الاشتراكات</div><h2 class="xh">رسوم الاشتراك</h2><p class="xp">يمكنك شراء دورة واحدة، أو الاشتراك في باقة تفتح لك كل الدورات.</p><table class="xt"><tr><th>الباقة</th><th>ما تشمله</th><th>السعر</th></tr><tr><td>دورة منفردة</td><td>دخول دائم لدورة واحدة</td><td>حسب الدورة</td></tr><tr><td>الباقة الشهرية</td><td>كل الدورات لمدة شهر</td><td>350 ج.م</td></tr><tr><td>الباقة السنوية</td><td>كل الدورات لمدة سنة</td><td>2,400 ج.م</td></tr><tr><td>باقة الأسرة</td><td>حتى ثلاثة حسابات</td><td>3,600 ج.م سنويًا</td></tr></table><div class="xn">الأسعار للعرض وتؤكدها المنصة عند الاشتراك. خصم 15% عند التسجيل في ثلاث دورات.</div></div></section>
+<section class="xs" id="teachers"><div class="xw"><div class="xk">المدربون</div><h2 class="xh">من يدرّس على المنصة</h2><p class="xp">مدربون ومعلمون مختارون بعد مراجعة خبراتهم ودرس تجريبي.</p><div class="xg3"><div class="xc"><div class="xav">ع</div><h3>أ. عمرو حجازي</h3><small>مدرب البرمجة</small><p>يعلّم أساسيات البرمجة بالمشروعات الصغيرة.</p></div><div class="xc"><div class="xav">ه</div><h3>أ. هبة المسيري</h3><small>مدربة اللغة الإنجليزية</small><p>تركز على المحادثة والكتابة المهنية.</p></div><div class="xc"><div class="xav">ف</div><h3>أ. فادي ناصف</h3><small>مدرب مهارات الدراسة</small><p>يدرّب الطلاب على التنظيم والتلخيص والتحضير للامتحانات.</p></div></div></div></section>
+<section class="xs alt" id="news"><div class="xw"><div class="xk">الأخبار</div><h2 class="xh">جديد المنصة</h2><div class="xg3" style="margin-top:20px"><div class="xc"><small>نوفمبر ٢٠٢٦</small><h3>دورات الشتاء</h3><p>ثماني دورات جديدة في الكتابة والبرمجة والحساب الذهني.</p></div><div class="xc"><small>نوفمبر ٢٠٢٦</small><h3>حصص مباشرة للمراجعة</h3><p>بدأت حصص المراجعة الأسبوعية لطلاب الإعدادية.</p></div><div class="xc"><small>أكتوبر ٢٠٢٦</small><h3>شهادة إتمام رقمية</h3><p>يمكن الآن تحميل شهادة الدورة بصيغة ملف.</p></div></div></div></section>
+<section class="xs  xf" id="faq"><div class="xw"><div class="xk">أسئلة شائعة</div><h2 class="xh">قبل أن تسجل</h2><div style="max-width:820px;margin-top:20px"><details><summary>هل أستطيع مشاهدة الدرس أكثر من مرة؟</summary><p>نعم، الدروس متاحة بعد التسجيل ويمكنك إعادتها كما تشاء.</p></details><details><summary>هل توجد شهادة؟</summary><p>نعم، تحصل على شهادة إتمام بعد اجتياز التقييم الأخير.</p></details><details><summary>هل الحصص مباشرة؟</summary><p>بعض الدورات فيها حصص مباشرة أسبوعية، وتبقى مسجلة لمن فاتته.</p></details><details><summary>هل أستطيع استرداد المبلغ؟</summary><p>نعم، خلال سبعة أيام من التسجيل إذا لم تتجاوز نصف الدورة.</p></details></div></div></section>
+<section class="xs alt" id="contact"><div class="xw"><div class="xg2"><div class="xinfo"><div class="xk">تواصل</div><h2 class="xh">نساعدك في الاختيار</h2><p class="xp">اكتب سؤالك وسيرد عليك فريق المنصة. البيانات التالية أماكن مؤقتة يستبدلها صاحب المنصة.</p><p><b>الهاتف:</b> <span class="xph">[رقم هاتف المنصة]</span></p><p><b>البريد:</b> <span class="xph">[البريد الإلكتروني]</span></p><p><b>العنوان:</b> <span class="xph">[عنوان المقر إن وجد]</span></p></div><form class="xform" id="cf"><label>الاسم</label><input required name="n" autocomplete="name"><label>رقم الهاتف</label><input required name="p" inputmode="tel" placeholder="رقمك للتواصل"><label>الموضوع</label><select name="s"><option>اختيار دورة</option><option>الاشتراكات</option><option>مشكلة تقنية</option><option>أخرى</option></select><label>رسالتك</label><textarea name="m" required></textarea><button type="submit">إرسال</button><div class="xok" role="status"></div></form></div></div></section>
+<footer>منصة دروب للدورات التعليمية<small>جميع الحقوق محفوظة. بيانات التواصل أماكن مؤقتة.</small></footer>
+<div class="ov" id="ov"></div>
+<div class="dw" id="dw"><h3>دوراتي <button id="cl" aria-label="إغلاق">×</button></h3><div class="ls" id="ls"></div><div class="tt"><span>الإجمالي</span><span id="tt">0 ج</span></div><button class="cb" id="ck">تأكيد التسجيل</button><div class="nt" id="nt"></div></div>
+
+<script>
+
+const C=["الكل","لغات","برمجة","مهارات دراسية","أطفال","مراجعات"];
+const P=[["الإنجليزية للمبتدئين","لغات",420],["أساسيات البرمجة بالمشروعات","برمجة",650,"جديد"],["مهارات التلخيص والمذاكرة","مهارات دراسية",300],["الحساب الذهني للأطفال","أطفال",380],["الفرنسية من الصفر","لغات",450,"خصم"],["مراجعة نحو الصف الثالث الإعدادي","مراجعات",260],["محادثة إنجليزية متقدمة","لغات",520],["مقدمة في تصميم المواقع","برمجة",600],["القراءة السريعة","مهارات دراسية",340],["القصص التفاعلية للأطفال","أطفال",280,"جديد"],["مراجعة رياضيات الثانوية","مراجعات",480,"خصم"],["الكتابة الإبداعية","مهارات دراسية",360]];
+const ic=['<svg viewBox="0 0 64 64" fill="none" stroke="#12a15c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14h20a4 4 0 014 4v32a4 4 0 00-4-4H8zM56 14H36a4 4 0 00-4 4v32a4 4 0 014-4h20z"/></svg>','<svg viewBox="0 0 64 64" fill="none" stroke="#12a15c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="48" height="34" rx="5"/><path d="M27 21l14 8-14 8zM22 54h20"/></svg>'];
+let cat='الكل',cart={};const $=i=>document.getElementById(i);
+function cats(){$('cats').innerHTML='';C.forEach(c=>{const b=document.createElement('button');b.className='ct'+(c==cat?' on':'');b.textContent=c;b.onclick=()=>{cat=c;cats();gr()};$('cats').appendChild(b)})}
+function gr(){const q=$('q').value.trim();const r=P.filter(p=>(cat=='الكل'||p[1]==cat)&&(p[0].includes(q)||p[1].includes(q)));$('ttl').textContent=cat=='الكل'?'كل الدورات':cat;$('cnt').textContent=r.length+' دورة';$('gr').innerHTML='';if(!r.length){$('gr').innerHTML='<div class="none">لا توجد دورات مطابقة، جرّب كلمة أخرى أو اطلب دورة جديدة</div>';return}r.forEach((p,i)=>{const d=document.createElement('div');d.className='pd';d.innerHTML=`<div class="im">${p[3]?'<span class="tg">'+p[3]+'</span>':''}${ic[i%2]}</div><h3>${p[0]}</h3><small>${p[1]}</small><div class="ft"><b>${p[2]} ج</b><button>سجّل</button></div>`;d.querySelector('button').onclick=()=>{cart[p[0]]=cart[p[0]]||{p:p[2],q:0};cart[p[0]].q++;up()};$('gr').appendChild(d)})}
+function up(){let n=0,s=0;$('ls').innerHTML='';Object.entries(cart).forEach(([k,v])=>{n+=1;s+=v.p*v.q;const l=document.createElement('div');l.className='ln';l.innerHTML=`<span>${k}</span><span><button>-</button> ${v.q} <button>+</button></span>`;const[m,a]=l.querySelectorAll('button');m.onclick=()=>{if(--v.q<=0)delete cart[k];up()};a.onclick=()=>{v.q++;up()};$('ls').appendChild(l)});if(!n)$('ls').innerHTML='<div class="none">لم تسجل في دورات بعد</div>';$('cn').textContent=n;const dsc=n>=3?Math.round(s*0.15):0;$('tt').textContent=(s-dsc)+' ج';$('nt').textContent=n&&n<3?'سجّل في '+(3-n)+' دورات إضافية للحصول على خصم 15%':n?'تم تطبيق خصم 15% بقيمة '+dsc+' ج':''}
+function d(o){$('dw').classList.toggle('on',o);$('ov').classList.toggle('on',o)}
+$('cb').onclick=()=>d(true);$('cl').onclick=()=>d(false);$('ov').onclick=()=>d(false);
+$('ck').onclick=()=>{if(!Object.keys(cart).length)return;cart={};up();$('nt').textContent='تم تسجيل طلبك، وسنرسل لك تفاصيل الدخول إلى الدورات.';};
+$('q').oninput=gr;
+$('f').onsubmit=e=>{e.preventDefault();$('fm').textContent='شكرًا '+$('fn').value+'، سجلنا طلبك لدورة '+$('fd').value+' وسنخبرك عند فتحها.';e.target.reset()};
+cats();gr();up();
+
+document.querySelectorAll('.xform').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const n=f.elements.n.value.trim();f.querySelector('.xok').textContent='شكرًا '+n+'، تم استلام رسالتك وسنرد عليك على الرقم الذي كتبته.';f.reset()}));
+</script>
+</body>
+</html>
